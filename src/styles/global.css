@@ -131,3 +131,10 @@ body::-webkit-scrollbar {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Scale type and spacing proportionally on large desktop displays. */
+@media (min-width: 1600px) {
+  html {
+    font-size: clamp(100%, 1vw, 150%);
+  }
+}

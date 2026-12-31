@@ -80,6 +80,10 @@ export const EXPERIENCE: Experience[] = [
 export const PROJECTS: Project[] = [
   {
     id: "keep-dishes-going",
+    repositories: [
+      { label: "Backend", url: "https://github.com/AbdulMominn/keep-dishes-going-backend" },
+      { label: "Frontend", url: "https://github.com/AbdulMominn/keep-dishes-going-frontend" },
+    ],
     title: "Keep Dishes Going",
     subtitle: "Food-ordering marketplace",
     summary:
@@ -105,6 +109,14 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "bandit-games",
+    repositories: [
+      { label: "Backend", url: "https://github.com/AbdulMominn/banditgames-backend" },
+      { label: "Frontend", url: "https://github.com/AbdulMominn/banditgames-frontend" },
+      { label: "AI Engine", url: "https://github.com/AbdulMominn/banditgames-ai-engine" },
+      { label: "ML Service", url: "https://github.com/AbdulMominn/banditgames-ml-service" },
+      { label: "Chatbot", url: "https://github.com/AbdulMominn/banditgames-chatbot" },
+      { label: "Tic-Tac-Toe", url: "https://github.com/AbdulMominn/banditgames-tictactoe-backend" },
+    ],
     title: "Bandit Games",
     subtitle: "Board-game platform with applied AI",
     summary:
@@ -138,6 +150,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "holmesgpt",
+    repository: { url: "https://github.com/AbdulMominn/holmesgpt-incident-response", visibility: "public" },
     title: "HolmesGPT Incident Response",
     subtitle: "AI-assisted Kubernetes investigation",
     summary:
@@ -160,6 +173,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "intel-image-classification",
+    repository: { url: "https://github.com/AbdulMominn/intel-image-classification", visibility: "public" },
     title: "Intel Image Classification",
     subtitle: "Computer-vision model study",
     summary:
@@ -226,6 +240,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "evalebike",
+    repository: { url: "https://github.com/AbdulMominn/evalebike-iot-platform", visibility: "public" },
     title: "eVALeBike",
     subtitle: "E-bike testing workflow system",
     summary:
@@ -246,7 +261,24 @@ export const PROJECTS: Project[] = [
     profiles: ["software", "backend", "solutions", "cloud"],
   },
   {
+    id: "evalebike-data-warehouse",
+    repository: { url: "https://github.com/AbdulMominn/evalebike-data-warehouse", visibility: "public" },
+    title: "eVALeBike Data Warehouse",
+    subtitle: "Dimensional analytics pipeline",
+    summary:
+      "Built a data warehouse and Power BI report for analysing e-bike rides, station usage and customer activity.",
+    engineering:
+      "PySpark and Spark SQL pipelines transformed PostgreSQL and weather data into dimensional tables in Delta Lake and Parquet, including Type 2 customer history.",
+    technologies: ["Python", "PySpark", "Spark SQL", "PostgreSQL", "Delta Lake", "Parquet", "Power BI", "Open-Meteo API"],
+    profiles: ["backend", "cloud", "solutions"],
+  },
+  {
     id: "enviroalert",
+    repositories: [
+      { label: "Backend", url: "https://github.com/AbdulMominn/enviroalert-backend" },
+      { label: "Arduino", url: "https://github.com/AbdulMominn/enviroalert-arduino-unor3-configration" },
+      { label: "Python Service", url: "https://github.com/AbdulMominn/enviroalert-python-service" },
+    ],
     title: "EnviroAlert",
     subtitle: "Connected air-quality monitor",
     summary:
@@ -267,6 +299,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "aspect-sentiment",
+    repository: { url: "https://github.com/AbdulMominn/aspect-based-sentiment-analysis", visibility: "public" },
     title: "Aspect-Based Sentiment Analysis",
     subtitle: "Comparing three NLP approaches",
     summary:
@@ -287,6 +320,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "ai-storytelling",
+    repository: { url: "https://github.com/AbdulMominn/multi-agent-story-writing", visibility: "public" },
     title: "AI Storytelling Workflow",
     subtitle: "Four-stage local LLM pipeline",
     summary:
@@ -298,6 +332,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "heart-disease-ml",
+    repository: { url: "https://github.com/AbdulMominn/heart-disease-classification", visibility: "public" },
     title: "Heart Disease Classification",
     subtitle: "Classical multiclass ML comparison",
     summary:
@@ -318,6 +353,10 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "movieinfo",
+    repositories: [
+      { label: "Backend", url: "https://github.com/AbdulMominn/movieinfo-backend" },
+      { label: "Client", url: "https://github.com/AbdulMominn/movieinfo-client" },
+    ],
     title: "MovieInfo",
     subtitle: "Java domain application",
     summary:
@@ -516,6 +555,9 @@ export const CONTACT = {
   email: "mailto:abdulmominam7@gmail.com",
   linkedin: "https://www.linkedin.com/in/abdul-momin-1561b8203",
   github: "https://github.com/AbdulMominn",
-  resume:
-    "https://docs.google.com/document/d/1WuUsIvcECETVdtYV854zA-mKcKp2Ifv8UbReYrCFlM0/export?format=pdf",
+  resumes: [
+    { label: "Full-Stack Software Engineer", url: "https://docs.google.com/document/d/1AFLxn0OEOKMlcvJ7p-QLhz9d8SK_iocvLItJVr5gJsQ/export?format=pdf" },
+    { label: "AI Engineer", url: "https://docs.google.com/document/d/1EnhBebvLMJEWdF6EaQjM-MR7P8vrctf7jOtCL4hK3fk/export?format=pdf" },
+    { label: "ML / MLOps Engineer", url: "https://docs.google.com/document/d/1EztOWi2EdQ8SfT5RGQmY4nUQE6y9pl2zwIYenrqD7LU/export?format=pdf" },
+  ],
 } as const;

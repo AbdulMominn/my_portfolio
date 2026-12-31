@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ResumeMenu } from "../ui/ResumeMenu";
 import { CONTACT } from "../../data/portfolio";
 
 const NAV_LINKS = [
@@ -161,9 +162,7 @@ export function Nav() {
         </div>
 
         <div className="mobile-menu__footer">
-          <a href={CONTACT.resume} target="_blank" rel="noreferrer" tabIndex={menuOpen ? 0 : -1}>
-            Resume
-          </a>
+          <ResumeMenu onSelect={closeMenu} />
           <a href={CONTACT.github} target="_blank" rel="noreferrer" tabIndex={menuOpen ? 0 : -1}>
             GitHub
           </a>

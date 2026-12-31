@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { CONTACT } from "../../data/portfolio";
 import type { Profile, ProfileId } from "../../types/portfolio";
+import { ResumeMenu } from "../ui/ResumeMenu";
 import { ProfileSwitcher } from "../profile-switcher/ProfileSwitcher";
 
 interface HeroSectionProps {
@@ -41,14 +42,7 @@ export function HeroSection({ profile, onProfileChange }: HeroSectionProps) {
           <h1 className="hero__name">Abdul Momin</h1>
 
           <div className="hero__socials" aria-label="Professional links">
-            <a className="hero__resume" href={CONTACT.resume} target="_blank" rel="noreferrer">
-              Resume
-              <span className="hero__resume-icon" aria-hidden="true">
-                <svg viewBox="0 0 12 12" focusable="false">
-                  <path d="M3 9 9 3M4 3h5v5" />
-                </svg>
-              </span>
-            </a>
+            <ResumeMenu placement="hero" />
             <a href={CONTACT.github} target="_blank" rel="noreferrer">
               GitHub
             </a>

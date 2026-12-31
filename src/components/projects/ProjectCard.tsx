@@ -51,6 +51,38 @@ export function ProjectCard({ project, profileId, featured }: ProjectCardProps) 
           </button>
         )}
       </div>
+
+      {project.repositories && project.repositories.length > 0 && (
+        <details className="project-card__repositories">
+          <summary>Repositories <span>({project.repositories.length})</span></summary>
+          <ul>
+            {project.repositories.map((repository) => (
+              <li key={repository.url}>
+                <a
+                  href={repository.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.title} ${repository.label} on GitHub (opens in a new tab)`}
+                >
+                  {repository.label} <span aria-hidden="true">↗</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+
+      {project.repository && (
+        <a
+          className="project-card__repository"
+          href={project.repository.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`View ${project.title} on GitHub${project.repository.visibility === "private" ? " (private repository)" : ""} (opens in a new tab)`}
+        >
+          GitHub{project.repository.visibility === "private" ? " · Private" : ""} <span aria-hidden="true">↗</span>
+        </a>
+      )}
     </GlassCard>
   );
 }

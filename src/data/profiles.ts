@@ -5,7 +5,7 @@ export const DEFAULT_PROFILE: ProfileId = "software";
 export const PROFILES: Record<ProfileId, Profile> = {
   software: {
     id: "software",
-    label: "Software",
+    label: "Full-Stack",
     eyebrow: "Software Engineer",
     headline: "Building products across the stack.",
     summary:
@@ -15,6 +15,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
       "bandit-games",
       "evalebike",
       "enviroalert",
+      "evalebike-data-warehouse",
       "movieinfo",
       "holmesgpt",
       "intel-image-classification",
@@ -50,6 +51,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
       "bandit-games",
       "evalebike",
       "movieinfo",
+      "evalebike-data-warehouse",
       "enviroalert",
       "holmesgpt",
       "recommendation-systems",
@@ -88,6 +90,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
       "bandit-games",
       "recommendation-systems",
       "reinforcement-learning",
+      "evalebike-data-warehouse",
       "aspect-sentiment",
       "ai-storytelling",
       "heart-disease-ml",
@@ -130,6 +133,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
       "enviroalert",
       "holmesgpt",
       "keep-dishes-going",
+      "evalebike-data-warehouse",
       "bandit-games",
       "movieinfo",
       "aspect-sentiment",
@@ -156,7 +160,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
   },
   cloud: {
     id: "cloud",
-    label: "Cloud",
+    label: "Cloud / Platform",
     eyebrow: "Cloud / Platform Engineering",
     headline: "Building the infrastructure software runs on.",
     summary:
@@ -166,6 +170,7 @@ export const PROFILES: Record<ProfileId, Profile> = {
       "bandit-games",
       "evalebike",
       "keep-dishes-going",
+      "evalebike-data-warehouse",
       "enviroalert",
       "movieinfo",
       "intel-image-classification",

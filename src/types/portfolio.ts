@@ -47,6 +47,8 @@ export interface Project {
   engineering: string;
   technologies: string[];
   profiles: ProfileId[];
+  repository?: { url: string; visibility: "public" | "private" };
+  repositories?: { label: string; url: string }[];
 }
 
 export interface SkillCategory {

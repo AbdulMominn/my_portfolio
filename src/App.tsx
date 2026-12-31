@@ -2,11 +2,13 @@ import { useEffect } from "react";
 import { EducationSection } from "./components/education/EducationSection";
 import { ExperienceSection } from "./components/experience/ExperienceSection";
 import { HeroSection } from "./components/hero/HeroSection";
+import Topography from "./components/topography/Topography";
 import { Nav } from "./components/navigation/Nav";
 import { ProjectsSection } from "./components/projects/ProjectsSection";
 import { SkillsSection } from "./components/skills/SkillsSection";
 import { ClosingQuote } from "./components/ui/ClosingQuote";
 import { SiteIntro } from "./components/ui/SiteIntro";
+import { ResumeMenu } from "./components/ui/ResumeMenu";
 import { CONTACT } from "./data/portfolio";
 import { PROFILES } from "./data/profiles";
 import { useProfile } from "./hooks/useProfile";
@@ -17,7 +19,6 @@ export default function App() {
   const profile = PROFILES[profileId];
 
   useEffect(() => {
-    document.title = `${profile.eyebrow} | Abdul Momin`;
     const description = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     description?.setAttribute("content", profile.summary);
   }, [profile]);
@@ -31,6 +32,28 @@ export default function App() {
       </a>
       <Nav />
       <HeroSection profile={profile} onProfileChange={selectProfile} />
+
+      <div className="portfolio-body">
+        <div className="portfolio-topography" aria-hidden="true">
+          <div className="portfolio-topography__viewport">
+            <Topography
+              color="#dfe1b0"
+              opacity={0.52}
+              lineCount={22}
+              lineWidth={1.2}
+              elevation={1}
+              foreground={0.2}
+              tilt={32}
+              speed={0.25}
+              direction="forward"
+              glow={0.6}
+              depthOfField={0.4}
+              fog={0.35}
+              hoverEffect="lift"
+              clickEffect="pulse"
+            />
+          </div>
+        </div>
 
       <main id="main-content" className="main-content shell">
         <ExperienceSection profileId={profileId} />
@@ -54,13 +77,12 @@ export default function App() {
             <a href={CONTACT.linkedin} target="_blank" rel="noreferrer">
               LinkedIn
             </a>
-            <a href={CONTACT.resume} target="_blank" rel="noreferrer">
-              Resume
-            </a>
+            <ResumeMenu />
           </div>
           <p className="site-footer__meta">Antwerp, Belgium · 2026</p>
         </div>
       </footer>
+      </div>
       </div>
     </>
   );
